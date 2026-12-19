@@ -1,3 +1,18 @@
+<p align="center">
+  <a href="https://aramkhx.github.io/aramkhx/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/forktail-still.png">
+    <img src="./assets/forktail.webp" width="100%" alt="Play Forktail. Race a ghost across floating blocks and outrun the whale.">
+  </picture></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://aramkhx.github.io/aramkhx/">▶ Play Forktail</a></strong> · Can you beat the ghost’s <strong>645 points</strong>?<br>
+  Tap or press <kbd>Space</kbd> to jump. Jump again in midair.
+</p>
+
+<details>
+<summary><strong>Play the route puzzle here on GitHub</strong></summary>
+
 <p><img src="./assets/start.png" width="100%" alt="Forktail. A fox faces two paths, one leading to a shield."></p>
 <h3>Can you outrun the whale?</h3>
 <p>Start with <strong>4 gas</strong>. Collect at least <strong>4 tokens</strong>. To escape the whale at the end, you’ll need <strong>2 gas or a shield</strong>.</p>
@@ -41,3 +56,5 @@
 </details>
 </details>
 <p><em>Open one choice at a time. Close a route to backtrack.</em></p>
+
+</details>
